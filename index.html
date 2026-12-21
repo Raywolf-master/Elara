@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elves Tales: A Jolly Pickle</title>
+<link rel="canonical" href="https://raywolf-master.github.io/Elara/">
+<meta property="og:url" content="https://raywolf-master.github.io/Elara/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Elves Tales: A Jolly Pickle">
+<meta property="og:description" content="The twelve bells begin to toll. The elves are assembling and wrapping gifts. Cookies are in the oven. Everything is wrapped up for the big night. Unless…">
+<meta property="og:image" content="https://raywolf-master.github.io/Elara/god-jul.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="525">
+<meta property="og:image:alt" content="Three elves hauling a sleigh piled with Christmas presents through the snow">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#051e22;color:#fff4d8;text-align:center;font-family:Georgia,serif}
+main{display:grid;grid-template-columns: minmax(280px,46%) 1fr;align-items:center;gap:5vw;max-width:1160px;margin:auto;padding:5vh 4vw;min-height:100svh}
+img{display:block;width:100%;outline:1px solid #cda360;outline-offset:6px}
+footer{font-size:13px;color:#ceb990;margin-top:24px}p{max-width:460px}main>div{min-width:0}
+small{display:block;font:bold 13px system-ui;letter-spacing:.3em;text-transform:uppercase;color:#ffd88c}
+h1{font-size:clamp(40px,5.8vw,80px);letter-spacing:-.045em;margin:8px 0;font-weight:normal}
+p{font-size:clamp(17px,2vw,21px);line-height:1.45;margin:10px auto 23px;padding:0 20px}
+section{width:min(92%,590px);margin:auto}
+.frame{margin:14px auto 22px;padding:6px;border:1px solid #cda360;border-radius:12px;overflow:hidden}
+button{color:#fff1ce;background:#95362c;border:1px solid #ecb174;border-radius:30px;font:bold 16px Georgia;padding:13px 25px;cursor:pointer}button:hover{background:#b44431}a{color:inherit}output{display:block;margin:10px;overflow-wrap:anywhere}
+@media(max-width:760px){main{display:block;padding:28px 10px}img{width:min(86vw,440px);margin:0 auto 30px}h1{font-size:10vw}p{font-size:17px}}</style></head>
+<body><main>
+<img src="god-jul.jpg" alt="Three elves hauling a sleigh piled with Christmas presents through the snow">
+<div><header><small>✦ Elves Tales ✦</small><h1>A Jolly Pickle</h1>
+<p>The twelve bells begin to toll. The elves are assembling and wrapping gifts. Cookies are in the oven.</p><p>Everything is wrapped up for the big night.</p><p><em>Unless…</em></p></header>
+<section><small>The thirteenth bell rings in</small>
+<div class="frame"><a data-type="countdown" data-id="12802156" class="tickcounter" style="display:block;position:relative;width:100%;height:0;padding-bottom:25%;margin:auto" title="Elves Tales: A Jolly Pickle" href="https://www.tickcounter.com/countdown/12802156/elves-tales-a-jolly-pickle">Elves Tales: A Jolly Pickle</a></div>
+<script async id="tickcounter-sdk" src="https://www.tickcounter.com/static/js/loader.js"></script>
+<button id="share">Share the mystery</button><output></output></section><footer><a href="https://commons.wikimedia.org/wiki/File:Nystrom_God-Jul_12.jpg">God Jul! · Jenny Nyström</a></footer></div></main>
+<script>
+document.querySelector('button').onclick=async()=>{
+const url=document.querySelector('link[rel=canonical]').href;
+try{if(navigator.share)return await navigator.share({title:document.title,url});
+await navigator.clipboard.writeText(url);document.querySelector('output').textContent='Invitation link copied!'}
+catch(e){if(e.name!=='AbortError')document.querySelector('output').textContent=url}}
+</script></body></html>
